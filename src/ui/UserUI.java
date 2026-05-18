@@ -14,7 +14,7 @@ public class UserUI {
 	
 	public void chooseOption() {
 		System.out.println("1. Register\n2. Login");
-		System.out.println("Enter Option");
+		//System.out.println("Enter Option");
 		int option = scan.nextInt();
 		scan.nextLine();
 		switch (option) {
